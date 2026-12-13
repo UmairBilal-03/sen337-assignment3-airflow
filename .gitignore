@@ -1,0 +1,8 @@
+airflow.db
+airflow.db-wal
+airflow.db-shm
+logs/
+__pycache__/
+*.pyc
+.env
+retail_data/
